@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Project Title</title>
+<meta charset="utf-8">
+<meta name="viewport" content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+<style> @-ms-viewport { width: device-width; } </style>
+<link rel="stylesheet" href="vendor/reset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="multiple-scenes ">
+
+<div id="pano"></div>
+
+<div id="sceneList">
+  <ul class="scenes">
+    
+      <a href="javascript:void(0)" class="scene" data-id="0-alpha_lobby">
+        <li class="text">Alpha_Lobby</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="1-alpha_lobby_left">
+        <li class="text">Alpha_Lobby_Left</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="2-alpha_lobby_right">
+        <li class="text">Alpha_Lobby_Right</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="3-alpha_lobby_right_collection">
+        <li class="text">Alpha_Lobby_Right_Collection</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="4-alpha_rooftop_back">
+        <li class="text">Alpha_Rooftop_Back</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="5-alpha_rooftop_front">
+        <li class="text">Alpha_Rooftop_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="6-basketballyard">
+        <li class="text">BasketballYard</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="7-beta_front">
+        <li class="text">Beta_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="8-beta_lobby">
+        <li class="text">Beta_Lobby</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="9-canteeen_2">
+        <li class="text">Canteeen_2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="10-canteen_1">
+        <li class="text">Canteen_1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="11-canteen_3">
+        <li class="text">Canteen_3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="12-canteen_front">
+        <li class="text">Canteen_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="13-delta_front">
+        <li class="text">Delta_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="14-delta_lobby_1">
+        <li class="text">Delta_Lobby_1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="15-delta_lobby_2">
+        <li class="text">Delta_Lobby_2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="16-delta_lobby_3">
+        <li class="text">Delta_Lobby_3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="17-epsilon_front">
+        <li class="text">Epsilon_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="18-epsilon_lobby">
+        <li class="text">Epsilon_Lobby</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="19-footballyard">
+        <li class="text">FootballYard</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="20-fourwisemonkey">
+        <li class="text">FourWiseMonkey</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="21-fptu_letter">
+        <li class="text">FPTU_Letter</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="22-frogphd_statue">
+        <li class="text">FrogPhD_Statue</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="23-gamma_hall">
+        <li class="text">Gamma_Hall</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="24-gamma_lobby">
+        <li class="text">Gamma_Lobby</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="25-hill">
+        <li class="text">Hill</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="26-lakeview">
+        <li class="text">LakeView</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="27-library_1stfloor">
+        <li class="text">Library_1stFloor</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="28-library_1stfloor_left">
+        <li class="text">Library_1stFloor_Left</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="29-library_1stfloor_right">
+        <li class="text">Library_1stFloor_Right</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="30-library_2ndfloor_left">
+        <li class="text">Library_2ndFloor_Left</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="31-library_2ndfloor_middle">
+        <li class="text">Library_2ndFloor_Middle</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="32-library_2ndfloor_right">
+        <li class="text">Library_2ndFloor_Right</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="33-library_front">
+        <li class="text">Library_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="34-library_stair">
+        <li class="text">Library_Stair</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="35-luk_1">
+        <li class="text">LUK_1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="36-luk_2">
+        <li class="text">LUK_2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="37-luk_garden">
+        <li class="text">LUK_Garden</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="38-luk_hall_1">
+        <li class="text">LUK_Hall_1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="39-luk_hall_2">
+        <li class="text">LUK_Hall_2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="40-lux_3">
+        <li class="text">LUX_3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="41-lux_4">
+        <li class="text">LUX_4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="42-metabridge">
+        <li class="text">MetaBridge</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="43-selfmademan">
+        <li class="text">SelfMadeMan</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="44-streetworkoutyard">
+        <li class="text">StreetWorkoutYard</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="45-studentservice">
+        <li class="text">StudentService</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="46-twitterbeanscoffee">
+        <li class="text">TwitterBeansCoffee</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="47-university_front">
+        <li class="text">University_Front</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="48-university_letter_landmark">
+        <li class="text">University_Letter_Landmark</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="49-vovinamyard_1">
+        <li class="text">VovinamYard_1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="50-vovinamyard_2">
+        <li class="text">VovinamYard_2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="51-vovinamyard_3">
+        <li class="text">VovinamYard_3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="52-walkway_1">
+        <li class="text">WalkWay_1</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="53-walkway_2">
+        <li class="text">WalkWay_2</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="54-walkway_3">
+        <li class="text">WalkWay_3</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="55-walkway_4">
+        <li class="text">WalkWay_4</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="56-walkway_5">
+        <li class="text">WalkWay_5</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="57-walkway_6">
+        <li class="text">WalkWay_6</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="58-walkway_7">
+        <li class="text">WalkWay_7</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="59-walkway_8">
+        <li class="text">WalkWay_8</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="60-walkway_9">
+        <li class="text">WalkWay_9</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="61-walkway_10">
+        <li class="text">WalkWay_10</li>
+      </a>
+    
+      <a href="javascript:void(0)" class="scene" data-id="62-walkway_stonetable">
+        <li class="text">WalkWay_StoneTable</li>
+      </a>
+    
+  </ul>
+</div>
+
+<div id="titleBar">
+  <h1 class="sceneName"></h1>
+</div>
+
+<a href="javascript:void(0)" id="autorotateToggle">
+  <img class="icon off" src="img/play.png">
+  <img class="icon on" src="img/pause.png">
+</a>
+
+<a href="javascript:void(0)" id="fullscreenToggle">
+  <img class="icon off" src="img/fullscreen.png">
+  <img class="icon on" src="img/windowed.png">
+</a>
+
+<a href="javascript:void(0)" id="sceneListToggle">
+  <img class="icon off" src="img/expand.png">
+  <img class="icon on" src="img/collapse.png">
+</a>
+
+<a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+  <img class="icon" src="img/up.png">
+</a>
+<a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+  <img class="icon" src="img/down.png">
+</a>
+<a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+  <img class="icon" src="img/left.png">
+</a>
+<a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+  <img class="icon" src="img/right.png">
+</a>
+<a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+  <img class="icon" src="img/plus.png">
+</a>
+<a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+  <img class="icon" src="img/minus.png">
+</a>
+
+<script src="vendor/screenfull.min.js" ></script>
+<script src="vendor/bowser.min.js" ></script>
+<script src="vendor/marzipano.js" ></script>
+
+<script src="data.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
